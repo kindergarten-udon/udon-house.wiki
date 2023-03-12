@@ -5,6 +5,12 @@
   </a>
 </h1>
 
+<h1>
+  <a href="https://github.com/orgs/kindergarten-udon/projects/3">
+    Bug / Q&A
+  </a>
+</h1>
+
 <h1>Progress</h1>
 <details>
   <summary>😀데일리 스크럼</summary>
