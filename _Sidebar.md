@@ -55,18 +55,13 @@
 <h1>📚Ground Rule</h1>
 <ul>
   <li>
-    <a href="https://github.com/likelion-js-project4/tving/wiki/git-commit-%EC%BB%A8%EB%B2%A4%EC%85%98">
+    <a href="https://github.com/kindergarten-udon/udon-house/wiki/git-commit-%EC%BB%A8%EB%B2%A4%EC%85%98">
       git commit 컨벤션
     </a>
   </li>
   <li>
-    <a href="https://github.com/likelion-js-project4/tving/wiki/git-branch-%EC%A0%84%EB%9E%B5">
+    <a href="https://github.com/kindergarten-udon/udon-house/wiki/git-branch-%EC%A0%84%EB%9E%B5">
       git branch 전략
-    </a>
-  </li>
-  <li>
-    <a href="https://github.com/orgs/likelion-js-project4/projects/1">
-      코딩 컨벤션
     </a>
   </li>
 </ul>
