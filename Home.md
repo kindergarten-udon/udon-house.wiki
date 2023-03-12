@@ -2,7 +2,7 @@ React 프로젝트의 진행 과정을 기록으로 남기는 공간입니다.
 
 ## Udon-house 프로젝트의 구성원
 
-|[이주(leejh4197)](https://github.com/leejh4197)|[유하(YUhari0901)](https://github.com/YUhari0901)|[조윤호(dydgh142)](https://github.com/dydgh142)|[장재우(oweaj)](https://github.com/oweaj)|[김수민(sumin-Kim-00)](https://github.com/sumin-Kim-00)|
+|[이주형(leejh4197)](https://github.com/leejh4197)|[유하리(YUhari0901)](https://github.com/YUhari0901)|[조윤호(dydgh142)](https://github.com/dydgh142)|[장재우(oweaj)](https://github.com/oweaj)|[김수민(sumin-Kim-00)](https://github.com/sumin-Kim-00)|
 |------|---|---|---|---|
 |<img src="https://github.com/leejh4197.png" width="140" />|<img src="https://github.com/YUhari0901.png" width="140">|<img src="https://github.com/dydgh142.png" width="140">|<img src="https://github.com/oweaj.png" width="140">|<img src ="https://github.com/sumin-Kim-00.png" width="140">|
 
