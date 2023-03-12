@@ -1,4 +1,4 @@
-<h1><a href="https://github.com/likelion-js-project4/tving/wiki">Home</a></h1>
+<h1><a href="https://github.com/kindergarten-udon/udon-house/wiki">Home</a></h1>
 <h1>
   <a href="https://github.com/orgs/kindergarten-udon/projects/1/views/1">
     Product Backlog
