@@ -15,7 +15,7 @@
       </a>
     </li>
     <li>
-      <a href="https://github.com/kindergarten-udon/udon-house/wiki/03.10-daily-scrum">
+      <a href="https://github.com/kindergarten-udon/udon-house/wiki/03.13-daily-scrum">
         3월 13일
       </a>
     </li>
