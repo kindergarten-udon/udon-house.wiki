@@ -10,48 +10,8 @@
   <summary>😀데일리 스크럼</summary>
   <ul>
     <li>
-      <a href="https://github.com/likelion-js-project4/tving/wiki/1%EC%9B%94-27%EC%9D%BC">
-        1월 27일
-      </a>
-    </li>
-    <li>
-      <a href="https://github.com/likelion-js-project4/tving/wiki/1%EC%9B%94-30%EC%9D%BC">
-        1월 30일
-      </a>
-    </li>
-    <li>
-      <a href="https://github.com/likelion-js-project4/tving/wiki/1%EC%9B%94-31%EC%9D%BC">
-        1월 31일
-      </a>
-    </li>
-    <li>
-      <a href="https://github.com/likelion-js-project4/tving/wiki/2%EC%9B%94-1%EC%9D%BC">
-        2월 1일
-      </a>
-    </li>
-    <li>
-      <a href="https://github.com/likelion-js-project4/tving/wiki/2%EC%9B%94-2%EC%9D%BC">
-        2월 2일
-      </a>
-    </li>
-    <li>
-      <a href="https://github.com/likelion-js-project4/taing/wiki/2%EC%9B%94-3%EC%9D%BC">
-        2월 3일
-      </a>
-    </li>
-    <li>
-      <a href="https://github.com/likelion-js-project4/taing/wiki/2%EC%9B%94-6%EC%9D%BC">
-        2월 6일
-      </a>
-    </li>
-    <li>
-      <a href="https://github.com/likelion-js-project4/taing/wiki/2%EC%9B%94-7%EC%9D%BC">
-        2월 7일
-      </a>
-    </li>
-    <li>
-      <a href="https://github.com/likelion-js-project4/taing/wiki/2%EC%9B%94-8%EC%9D%BC">
-        2월 8일
+      <a href="https://github.com/kindergarten-udon/udon-house/wiki/03.10-daily-scrum">
+        3월 10일
       </a>
     </li>
   </ul>
