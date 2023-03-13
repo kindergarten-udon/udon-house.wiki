@@ -28,7 +28,7 @@ Udon-House 프로젝트는 2023년 3월 10일 ~ 2023년 3월 28일까지의 기�
 |------|---|---|---|---|---|---|
 | | | |1|2|3|4|
 |5|6|7|8|9|[10](https://github.com/kindergarten-udon/udon-house/wiki/03.10-daily-scrum)|11|
-|12|[13](https://github.com/kindergarten-udon/udon-house/wiki/03.13-daily-scrum)|14|15|16|17|18|
+|12|[13](https://github.com/kindergarten-udon/udon-house/wiki/03.13-daily-scrum)|[14](https://github.com/kindergarten-udon/udon-house/wiki/03.14-daily-scrum)|[15]https://github.com/kindergarten-udon/udon-house/wiki/03.15-daily-scrum|[16](https://github.com/kindergarten-udon/udon-house/wiki/03.16-daily-scrum)|[17](https://github.com/kindergarten-udon/udon-house/wiki/03.17-daily-scrum)|18|
 |19|20|21|22|23|24|25|
 |26|27|28|29|30|31||
 
