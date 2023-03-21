@@ -51,17 +51,17 @@
       </a>
     </li>
  <li>
-      <a href="https://github.com/kindergarten-udon/udon-house/wiki/03.20-daily-scrum">
+      <a href="https://github.com/kindergarten-udon/udon-house/wiki/03.21-daily-scrum">
         3월 21일
       </a>
     </li>
  <li>
-      <a href="https://github.com/kindergarten-udon/udon-house/wiki/03.20-daily-scrum">
+      <a href="https://github.com/kindergarten-udon/udon-house/wiki/03.22-daily-scrum">
         3월 22일
       </a>
     </li>
  <li>
-      <a href="https://github.com/kindergarten-udon/udon-house/wiki/03.20-daily-scrum">
+      <a href="https://github.com/kindergarten-udon/udon-house/wiki/03.23-daily-scrum">
         3월 23일
       </a>
     </li>
