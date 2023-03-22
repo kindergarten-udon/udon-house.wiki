@@ -36,7 +36,7 @@ Udon-House 프로젝트는 2023년 3월 10일 ~ 2023년 3월 28일까지의 기�
 ## 주간 스프린트 회의
 |week1|week2|week3|
 |------|---|---|
-|[3월 10일 - 3월 14일](https://github.com/kindergarten-udon/udon-house/wiki/week1-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)|[3월 15일 - 3월 21일]()|[3월 22일 - 3월 28일]()|
+|[3월 10일 - 3월 14일](https://github.com/kindergarten-udon/udon-house/wiki/week1-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)|[3월 15일 - 3월 21일](https://github.com/kindergarten-udon/udon-house/wiki/week2-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)|[3월 22일 - 3월 28일](https://github.com/kindergarten-udon/udon-house/wiki/week3-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)|
 
 ## 주간 스프린트 회고
 |week1|week2|week3|
