@@ -96,7 +96,7 @@
       </a>
     </li>
     <li>
-      <a href="#">
+      <a href="https://github.com/kindergarten-udon/udon-house/wiki/week2-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0">
         Week2
       </a>
     </li>
