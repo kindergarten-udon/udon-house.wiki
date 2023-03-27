@@ -65,6 +65,16 @@
         3월 23일
       </a>
     </li>
+<li>
+      <a href="https://github.com/kindergarten-udon/udon-house/wiki/03.24-daily-scrum">
+        3월 24일
+      </a>
+    </li>
+<li>
+      <a href="https://github.com/kindergarten-udon/udon-house/wiki/03.27-daily-scrum">
+        3월 27일
+      </a>
+    </li>
   </ul>
 </details>
 <details>
