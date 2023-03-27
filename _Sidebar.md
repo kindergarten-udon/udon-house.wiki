@@ -75,6 +75,11 @@
         3월 27일
       </a>
     </li>
+<li>
+      <a href="https://github.com/kindergarten-udon/udon-house/wiki/03.28-daily-scrum">
+        3월 28일
+      </a>
+    </li>
   </ul>
 </details>
 <details>
