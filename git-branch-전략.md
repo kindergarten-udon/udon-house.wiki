@@ -6,9 +6,9 @@
 
 ## 브랜치 명
 
-- main - 완성 브랜치
+- main - 최종 배포 브랜치
 
-- develop - main에 merge하기 전 test 할 브랜치
+- develop - 기능 개발 환경 브랜치
 
 - feature/hari/login-register - 유하리의 로그인,회원가입 브랜치
 
